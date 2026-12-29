@@ -97,3 +97,7 @@ Written with the help of an AI assistant. Questions and faults: open an issue.
 Made by [ArabyBot](https://arabybot.com/?lang=en), customer messages in Arabic on WhatsApp, Instagram and Messenger.
 
 MIT License. The numbering plans are under the Apache License 2.0, see `NOTICE`.
+
+## بالعربية
+
+حزمة Julia لتنظيف قوائم العملاء: تجمع الاسم الواحد المكتوب بأكثر من شكل، وتوحّد أرقام الهواتف العربية قبل التجميع والربط. من [عربي بوت](https://arabybot.com/solutions/whatsapp)، بوت واتساب للشركات والمتاجر العربية.
